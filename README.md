@@ -110,3 +110,5 @@ VR 환경에서 직접 망치를 움직이고 두더지를 타격함으로써 �
 
 \- 버전 관리: GitHub, GitHub Desktop
 
+https://chatgpt.com/share/6b2005fe-4300-83ee-a37f-a80aaac42c12 gpt 대화 내용
+
